@@ -316,7 +316,7 @@ and a subscription exists, it will be sent.
 
 ### removeSubscription(topic: string : void
 
-Remove (unsubscribe) to a specific topic.
+Remove (unsubscribe) to a specific
 
   
 ### .getConnections(_alias:String_): Array<ThorIO.Connection>
