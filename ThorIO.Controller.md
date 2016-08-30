@@ -314,11 +314,10 @@ Adding a subscription on the controller will not automaticly
 add a subscription on the client, but if a message is published in the topic
 and a subscription exists, it will be sent.
 
-### removeSubscription(topic: string : void
+### removeSubscription(topic: string): void
 
-Remove (unsubscribe) to a specific
+Remove (unsubscribe) to a specific topic.
 
-  
 ### .getConnections(_alias:String_): Array<ThorIO.Connection>
 
 get all clients (connections) on the specified controller.y If no alias 
@@ -334,7 +333,5 @@ TBD
 ###    find<T, U>(array: T[], predicate: (item: any) => boolean, selector?: (item: T) => U): U[];
 
 TBD
-
-
 
 
