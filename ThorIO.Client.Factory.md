@@ -20,7 +20,7 @@ The array of controllers corresponds to the alias defined by using the `@Control
 
 ##Events
 
-###.OnOpn(a:ThorIO.Proxy,b:ThorIO.Proxy...) 
+###.OnOpen(a:ThorIO.Proxy,b:ThorIO.Proxy...) 
 
 When the connection to the endpoint specified (using `.Factory`) is established, the `OnOpen` event will fire and pass 1-n `ThorIO.Client.Proxy` based on the Controllers specified.  
  
@@ -66,7 +66,7 @@ This removes the registered proxy.
 
 ###. Close() : void
 
-This closes the client connection to the endpoint. Will close all ThorIO.Channels created. 
+This closes the client connection to the endpoint. Will close all `ThorIO.Client.Proxy` instances created. 
 
 ### .Reconnect()
 
