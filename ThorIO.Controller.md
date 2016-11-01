@@ -200,8 +200,21 @@ method on all connected clients - in other words,
 
     };
 
-
 Note: the `topic` could of course be different from `sayResult`
+
+###  invokeToOthers(data: any, topic: string, controller?: string, buffer?: any): ThorIO.Controller
+
+This method is similar to the invokeToAll method, the difference is that it will invoke the method on all connected clients except the the callee.
+
+    / send a message to all clients connected to 'foo'
+	..
+
+    @CanInvoke(true)
+	public Say = function (sayMessage:SayMessage,topic:string,controller:string) {
+
+       	 this.invokeToOthers(sayMessage, "sayResult");
+
+    };
 
 ### .invokeTo(expression:Function,data:any,topic:string,_controller:string_) : ThorIO.Controller
 
