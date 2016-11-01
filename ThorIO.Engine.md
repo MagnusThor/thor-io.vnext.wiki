@@ -6,9 +6,9 @@ TBD
 ## .Engine : ThorIO.Engine
 
 
-Create a new Engine that enables you to connect using the WebSocket client - https://github.com/MagnusThor/thorio/wiki/Client-(WebSocket)    
+Create a new Engine that enables you to connect using the WebSockets or 1-n many endpoints using custom protocols (ITransports) ot the built-in transports`ThorIO.WebSocketTransport`,`ThorIO.SimpleTransport`
 
-     ThorIO.Engine(Array<ThorIO.Controller>) : ThorIO.Engine;
+  ###ThorIO.Engine(array:ThorIO.Controller) : ThorIO.Engine;
 
 **Example**
 
