@@ -19,13 +19,25 @@ Provide an array of ThorIO.Controller's ( see ThorIO.Controller).
     [ThorIO.Controller,...]
 
 
-## .addConnection(WebSocket): void
+## .addWebSocket(websocket,request): void
 
 using `express-ws` where the ThorIO.Engine instance is name `thorIO` 
 
     app.ws("/", function (ws, req) {
-    	thorIO.addConnection(ws); // add the connection to the engine
+    	thorIO.addWebSocket(ws); // add the connection to the engine
     });
+### .addEndpoint(transport:ITransport,host:string,port:number):net.Server
+
+To enable other types of transports (protocols) than WebSockets, you can add your custom transports (protocols ) to the ThorIO.Engine.  ThorIO includes to standard protocols ; `WebSocketTransport` and `SimpleTransport`.  
+
+    let thorIO = new ThorIO.Engine([
+    ChatController
+    ]);
+    thorIO.addEndpoint(ThorIO.SimpleTransport,"127.0.0.1",1337) 
+
+This example adds an ThorIO.SimpleTransport endpoint to the Engine, and will server it on 127.0.0.1:1337
+
+
 
 ### server.js (using express & express-ws )
 
@@ -42,7 +54,7 @@ Set up a thorio engine endpoint for websocket connections using express on port 
     var thorIO = new ThorIO.Engine([fooController]);
 
 	app.ws("/", function (ws, req) {
-    	thorIO.addConnection(ws); // add the Connection
+    	thorIO.addWebSocket(ws,req); // add the Connection
 	});
 
     app.listen(process.env.port || 1337);
