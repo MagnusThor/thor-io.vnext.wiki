@@ -24,7 +24,7 @@ Provide an array of ThorIO.Controller's ( see ThorIO.Controller).
 using `express-ws` where the ThorIO.Engine instance is name `thorIO` 
 
     app.ws("/", function (ws, req) {
-    	thorIO.addWebSocket(ws); // add the connection to the engine
+    	thorIO.addWebSocket(ws,req); // add the connection to the engine
     });
 ### .addEndpoint(transport:ITransport,host:string,port:number):net.Server
 
