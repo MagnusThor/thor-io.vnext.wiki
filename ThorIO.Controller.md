@@ -43,7 +43,7 @@ The ControllerProperties is applied to your controller class, it set the alias
 of the controller, tells if it seald as well as its actually makes your controller
 class able to register to the ThorIO.Engine. 
 
-### alias:stirng
+### alias:string
 Set the alias on the controller. The alias of the controller is 
 used when you connect from using ThorIOClient. 
 
