@@ -1,13 +1,12 @@
 ##ThorIO.Client.Factory
 
-You will need a `ThorIO.Client.Factory` when connecting to a ThorIO.Engine (server) and the ThorIO.Controllers you have provided/registered.   The factory is simple in itself. It just opens the connection to the endpoints and controllers and provides a `ThorIO.Client.Proxy` for each `ThorIO.Controller` . Proxy's are the things to have a closer look at. 
+You will need a `ThorIO.Client.Factory` when connecting to a ThorIO.Engine (server) and the ThorIO.Controllers you have provided/registered.   The factory is simple in itself. It just opens the connection to the endpoints and controllers and provides a `ThorIO.Client.Proxy` for each `ThorIO.Controller` . Proxy's are the things to have a closer look at, see [ThorIO.Client.Proxy](https://github.com/MagnusThor/thor-io.vnext/wiki/ThorIO.Client.Proxy)
 
 
 ### Installation
 
     npm install thor-io.vnext 
  
-
 
 ##.Factory(url:string,controllers:Array[string]): ThorIO.Factory
 
