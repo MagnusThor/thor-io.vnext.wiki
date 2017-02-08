@@ -18,6 +18,7 @@ To create a custom transport (protocol) implement this interface.
     }
 ###Built-in Transports (Protocols)
 
-ThorIO contains to built-in transports.  One that is used when connecting WebSocket clients to the engine using the engine.addWebSocket method and one very simple transport that you can use for instance with telnet or putty.  The simple transport is called SimpleTransort and can be considered to be used with non-websocket "speaking" clients.
+ThorIO contains three built-in transports.  One that is used when connecting WebSocket clients to the engine using the engine.addWebSocket method and two very simple transports that you can use for instance with telnet, putty, micro-controllers.   See [ThorIO.Client.NodeJSClient](https://github.com/MagnusThor/thor-io.vnext/wiki/ThorIO.Client.NodeJSClient)
+
 
  
