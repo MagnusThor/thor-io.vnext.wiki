@@ -30,8 +30,18 @@ Install the nodejs-client using npm package
 
 ####open(host: string, port: number, controller: string): void
 
+####close(): void;
 
+####on(topic: string, fn: Function): void;
 
+####off(topic: string): void;
 
+####once(topic: string, fn: Function): void;
+
+####subscribe(topic: string, controller: string, fn: Function): void;
+
+####unsubscribe(topic: string, controller: string): void
+
+####invoke(topic: string, data: any, controller: string): void;
 
      
