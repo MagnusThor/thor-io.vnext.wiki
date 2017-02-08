@@ -61,3 +61,42 @@ Removes a listener for a specific topic and removes the subscription on the cont
 
 Calls a method on the controller by call invoke. See for [ThorIO.Controller](https://github.com/MagnusThor/thor-io.vnext/wiki/ThorIO.Controller) for more information.
 
+###Example client 
+
+The example below connects to a controller named "microservice" hosted on an Engine at 127.0.0.1 and port 4503. It listens to the onOpen event and invokes a method called temperatureUpdate each second.
+
+    import { ThorIO  } from 'thor-io.node-client'
+
+
+    let client = new ThorIO.Client.NodeJSClient(ThorIO.Client.BufferMessage);
+
+    client.onOpen = () => {
+
+     console.log("Connected to microservice (controller)..")
+    
+     setInterval(() => {
+         let t  = 1 + (Math.random() * 10);
+        client.invoke("temperatureUpdate",{
+            temp:t
+        },"microservice");
+       
+     },1000);    
+    }
+
+    client.on("temperatureChange", (message: any) => {
+       console.log("temperatureChange ->", message);
+    });
+
+    let url = "127.0.0.1";
+    console.log("Connecting to " + url)
+
+    client.open(url, 4503, "microservice");
+
+
+
+
+
+
+
+  
+
