@@ -61,4 +61,16 @@ Set up a thorio engine endpoint for websocket connections using express on port 
 
 ## Non WebSocket clients
 
-TBD
+If you want to connect a client that cant use the WebSockets protocol you are able to use custom protocols/ transports(message formats) [ThorIO.ITransport](https://github.com/MagnusThor/thor-io.vnext/wiki/ThorIO.ITransport). ThorIO offers two built-in transports  - `ThorIO.Client.BufferMessage` and `ThorIO.Client.PipeMessage`.  See how to addEnpoint under [ThorIO.Engine](https://github.com/MagnusThor/thor-io.vnext/wiki/ThorIO.Engine)
+
+
+### nodeJS client
+
+To use custom protocols and transports install the nodejs-client npm package
+
+    npm install thor-io.vnext.nodejs-client 
+
+
+See NodeJSClient section .
+
+
